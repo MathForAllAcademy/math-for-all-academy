@@ -1,0 +1,294 @@
+[
+ {
+  "lesson": "1.1",
+  "before": 39,
+  "after": 32,
+  "roles": {
+   "title": 1,
+   "concept": 8,
+   "blank": 8,
+   "halfway": 6,
+   "done": 8,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "1.2",
+  "before": 45,
+  "after": 39,
+  "roles": {
+   "title": 1,
+   "concept": 9,
+   "blank": 10,
+   "done": 10,
+   "halfway": 8,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "1.3",
+  "before": 41,
+  "after": 26,
+  "roles": {
+   "title": 1,
+   "concept": 12,
+   "quick": 2,
+   "blank": 3,
+   "halfway": 2,
+   "done": 3,
+   "single": 3
+  }
+ },
+ {
+  "lesson": "1.4",
+  "before": 41,
+  "after": 36,
+  "roles": {
+   "title": 1,
+   "concept": 12,
+   "blank": 8,
+   "done": 8,
+   "halfway": 6,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "2.1",
+  "before": 41,
+  "after": 37,
+  "roles": {
+   "title": 1,
+   "concept": 7,
+   "blank": 10,
+   "done": 10,
+   "halfway": 8,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "2.2",
+  "before": 45,
+  "after": 33,
+  "roles": {
+   "title": 1,
+   "concept": 9,
+   "blank": 8,
+   "done": 8,
+   "halfway": 6,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "2.3",
+  "before": 42,
+  "after": 35,
+  "roles": {
+   "title": 1,
+   "concept": 11,
+   "blank": 8,
+   "done": 8,
+   "halfway": 5,
+   "single": 1,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "3.1",
+  "before": 41,
+  "after": 36,
+  "roles": {
+   "title": 1,
+   "concept": 16,
+   "blank": 7,
+   "halfway": 2,
+   "done": 7,
+   "single": 1,
+   "quick": 2
+  }
+ },
+ {
+  "lesson": "3.2",
+  "before": 40,
+  "after": 35,
+  "roles": {
+   "title": 1,
+   "concept": 14,
+   "blank": 8,
+   "done": 8,
+   "halfway": 3,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "3.3",
+  "before": 40,
+  "after": 35,
+  "roles": {
+   "title": 1,
+   "concept": 13,
+   "blank": 8,
+   "done": 8,
+   "halfway": 2,
+   "single": 2,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "4.1",
+  "before": 40,
+  "after": 33,
+  "roles": {
+   "title": 1,
+   "concept": 14,
+   "blank": 6,
+   "halfway": 5,
+   "done": 6,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "4.2",
+  "before": 41,
+  "after": 31,
+  "roles": {
+   "title": 1,
+   "concept": 10,
+   "blank": 7,
+   "done": 7,
+   "halfway": 5,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "4.3",
+  "before": 40,
+  "after": 34,
+  "roles": {
+   "title": 1,
+   "concept": 14,
+   "blank": 6,
+   "done": 6,
+   "halfway": 4,
+   "single": 2,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "5.1",
+  "before": 44,
+  "after": 40,
+  "roles": {
+   "title": 1,
+   "concept": 8,
+   "blank": 15,
+   "done": 15,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "5.2",
+  "before": 42,
+  "after": 32,
+  "roles": {
+   "title": 1,
+   "concept": 17,
+   "blank": 5,
+   "done": 5,
+   "single": 1,
+   "halfway": 2,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "5.3",
+  "before": 42,
+  "after": 40,
+  "roles": {
+   "title": 1,
+   "concept": 27,
+   "blank": 5,
+   "done": 5,
+   "single": 1,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "6.1",
+  "before": 41,
+  "after": 39,
+  "roles": {
+   "title": 1,
+   "concept": 11,
+   "blank": 12,
+   "done": 12,
+   "halfway": 2,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "6.2",
+  "before": 42,
+  "after": 38,
+  "roles": {
+   "title": 1,
+   "concept": 10,
+   "blank": 11,
+   "halfway": 4,
+   "done": 11,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "6.3",
+  "before": 44,
+  "after": 39,
+  "roles": {
+   "title": 1,
+   "concept": 7,
+   "blank": 15,
+   "done": 15,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "7.1",
+  "before": 44,
+  "after": 39,
+  "roles": {
+   "title": 1,
+   "concept": 15,
+   "blank": 6,
+   "halfway": 3,
+   "done": 6,
+   "single": 7,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "7.2",
+  "before": 42,
+  "after": 39,
+  "roles": {
+   "title": 1,
+   "concept": 15,
+   "blank": 10,
+   "done": 10,
+   "single": 2,
+   "quick": 1
+  }
+ },
+ {
+  "lesson": "7.3",
+  "before": 45,
+  "after": 38,
+  "roles": {
+   "title": 1,
+   "concept": 19,
+   "blank": 7,
+   "done": 7,
+   "halfway": 2,
+   "single": 1,
+   "quick": 1
+  }
+ }
+]

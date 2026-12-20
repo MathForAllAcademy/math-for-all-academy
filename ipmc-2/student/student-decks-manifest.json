@@ -1,0 +1,80 @@
+[
+ {
+  "lesson": "2.1",
+  "before": 57,
+  "after": 40,
+  "roles": {
+   "title": 1,
+   "concept": 22,
+   "blank": 5,
+   "halfway": 5,
+   "done": 5,
+   "single": 2
+  }
+ },
+ {
+  "lesson": "2.2",
+  "before": 67,
+  "after": 40,
+  "roles": {
+   "title": 1,
+   "concept": 16,
+   "blank": 7,
+   "halfway": 7,
+   "done": 7,
+   "single": 2
+  }
+ },
+ {
+  "lesson": "2.3",
+  "before": 64,
+  "after": 40,
+  "roles": {
+   "title": 1,
+   "concept": 16,
+   "blank": 7,
+   "halfway": 7,
+   "done": 7,
+   "single": 2
+  }
+ },
+ {
+  "lesson": "2.4",
+  "before": 67,
+  "after": 40,
+  "roles": {
+   "title": 1,
+   "concept": 13,
+   "blank": 8,
+   "halfway": 8,
+   "done": 8,
+   "single": 2
+  }
+ },
+ {
+  "lesson": "2.5",
+  "before": 65,
+  "after": 40,
+  "roles": {
+   "title": 1,
+   "concept": 13,
+   "blank": 8,
+   "halfway": 8,
+   "done": 8,
+   "single": 2
+  }
+ },
+ {
+  "lesson": "2.6",
+  "before": 70,
+  "after": 40,
+  "roles": {
+   "title": 1,
+   "concept": 13,
+   "blank": 8,
+   "halfway": 8,
+   "done": 8,
+   "single": 2
+  }
+ }
+]
