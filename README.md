@@ -36,6 +36,8 @@ Each course folder includes `student/teacher-keys-PIN.zip` — the worked answer
 - [2021 IPMC 1 — Foundations](ipmc-1/) — [YouTube playlist](https://www.youtube.com/playlist?list=PLE7z23k1urqw)
 - [2021 IPMC 2 — Interior Systems](ipmc-2/) — [YouTube playlist](https://www.youtube.com/playlist?list=PLCqsRxve_lZU)
 - [2021 IPMC 3 — Unsafe, Emergency & Demolition](ipmc-3/) — [YouTube playlist](https://www.youtube.com/playlist?list=PLStB2pKf0D80)
+- [SAT Prep](sat-prep/) — [YouTube playlist](https://www.youtube.com/playlist?list=PLJxaRnNjG5Ls)
+- [ACT Prep](act-prep/) — [YouTube playlist](https://www.youtube.com/playlist?list=PLQIITuz7PdbA)
 
 ## How to use a course
 

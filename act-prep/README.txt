@@ -1,0 +1,20 @@
+ACT Prep — Math For All course pack
+
+Playlist: https://www.youtube.com/playlist?list=PLQIITuz7PdbA
+Shorts playlist: https://www.youtube.com/playlist?list=PLBLvUCWQoyrs
+
+student/ contains the lesson PowerPoints, worksheets and quizzes for all
+20 lessons, plus teacher-keys-PIN.zip (worked answer keys locked with a PIN
+given out separately; a short PIN is a classroom-honesty lock, not strong
+security).
+
+All practice questions are original. Math For All is not affiliated with or
+endorsed by ACT, Inc. ACT is a trademark of ACT, Inc., which was not
+involved in the production of this course.
+
+License — copy it freely with credit to Math For All; do not sell unaltered.
+See LICENSE.txt.
+
+Teacher keys: teacher-keys-PIN.zip is included, locked with a PIN. To get
+the PIN, leave a comment on a YouTube video for this course asking for the
+PIN, and it will be provided.
