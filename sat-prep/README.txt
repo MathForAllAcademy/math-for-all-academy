@@ -18,3 +18,5 @@ See LICENSE.txt.
 Teacher keys: teacher-keys-PIN.zip is included, locked with a PIN. To get
 the PIN, leave a comment on a YouTube video for this course asking for the
 PIN, and it will be provided.
+
+Study guide: student/sat-math-study-guide.pdf — formula/study guide for this course, free like everything else. No email, no sign-up.
