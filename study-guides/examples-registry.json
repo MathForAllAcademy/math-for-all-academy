@@ -1,0 +1,356 @@
+{
+ "trig": [
+  {
+   "n": 1,
+   "slug": "01-find-side-sine",
+   "title": "Find the Side with Sine",
+   "answer": "x \u2248 7.42",
+   "video": "https://youtu.be/FfS29v4tYKU"
+  },
+  {
+   "n": 2,
+   "slug": "02-find-angle-tangent",
+   "title": "Find the Angle with Tangent",
+   "answer": "\u03b8 \u2248 36.9\u00b0",
+   "video": "https://youtu.be/azfa8fZI8aw"
+  },
+  {
+   "n": 3,
+   "slug": "03-kite-height",
+   "title": "Kite Height",
+   "answer": "h \u2248 65.5 ft",
+   "video": "https://youtu.be/7CUSNid_32Y"
+  },
+  {
+   "n": 4,
+   "slug": "04-ramp-length",
+   "title": "Ramp Length",
+   "answer": "L \u2248 17.3 ft",
+   "video": "https://youtu.be/wZFA3vCqA10"
+  },
+  {
+   "n": 5,
+   "slug": "05-tree-shadow",
+   "title": "Tree Height from Its Shadow",
+   "answer": "h \u2248 20.0 ft",
+   "video": "https://youtu.be/-EAeYc68eMc"
+  },
+  {
+   "n": 6,
+   "slug": "06-bearing-components",
+   "title": "Bearing: North and East",
+   "answer": "25 mi north, 43.3 mi east",
+   "video": "https://youtu.be/LlfOStA9plI"
+  },
+  {
+   "n": 7,
+   "slug": "07-unit-circle-150",
+   "title": "Unit Circle: 150 Degrees",
+   "answer": "sin 150\u00b0 = 1/2, cos 150\u00b0 = \u2212\u221a3/2",
+   "video": "https://youtu.be/-qsG2YPv54E"
+  },
+  {
+   "n": 8,
+   "slug": "08-identity-sin-cos",
+   "title": "The Big Identity",
+   "answer": "cos \u03b8 = 4/5",
+   "video": "https://youtu.be/lf0aDMmnfgo"
+  },
+  {
+   "n": 9,
+   "slug": "09-law-of-sines",
+   "title": "Law of Sines Intro",
+   "answer": "a \u2248 8.21",
+   "video": null
+  },
+  {
+   "n": 10,
+   "slug": "10-law-of-cosines",
+   "title": "Law of Cosines Intro",
+   "answer": "c \u2248 6.24",
+   "video": null
+  },
+  {
+   "n": 11,
+   "slug": "11-radians-to-degrees",
+   "title": "Radians to Degrees",
+   "answer": "150\u00b0",
+   "video": "https://youtu.be/PaA2bYXfHAk"
+  },
+  {
+   "n": 12,
+   "slug": "12-arc-length",
+   "title": "Arc Length",
+   "answer": "s \u2248 8.38",
+   "video": null
+  },
+  {
+   "n": 13,
+   "slug": "13-coterminal-reference",
+   "title": "Coterminal & Reference Angles",
+   "answer": "60\u00b0 coterminal, 60\u00b0 reference",
+   "video": null
+  },
+  {
+   "n": 14,
+   "slug": "14-six-functions-point",
+   "title": "Six Functions from a Point",
+   "answer": "sin \u03b8 = 4/5, cos \u03b8 = \u22123/5",
+   "video": null
+  },
+  {
+   "n": 15,
+   "slug": "15-amplitude-period",
+   "title": "Amplitude & Period",
+   "answer": "Amplitude 3, period \u03c0",
+   "video": null
+  },
+  {
+   "n": 16,
+   "slug": "16-phase-shift",
+   "title": "Phase Shift",
+   "answer": "Shift right \u03c0/6",
+   "video": null
+  },
+  {
+   "n": 17,
+   "slug": "17-tangent-period",
+   "title": "Tangent Graph Period",
+   "answer": "Period \u03c0/2",
+   "video": null
+  },
+  {
+   "n": 18,
+   "slug": "18-verify-identity",
+   "title": "Verify an Identity",
+   "answer": "Verified: equals 1",
+   "video": null
+  },
+  {
+   "n": 19,
+   "slug": "19-sin-sum-75",
+   "title": "Sine Sum Formula",
+   "answer": "sin 75\u00b0 = (\u221a6+\u221a2)/4 \u2248 0.966",
+   "video": null
+  },
+  {
+   "n": 20,
+   "slug": "20-double-angle",
+   "title": "Double-Angle Cosine",
+   "answer": "cos 2\u03b8 = 0.28",
+   "video": null
+  },
+  {
+   "n": 21,
+   "slug": "21-half-angle",
+   "title": "Half-Angle Sine",
+   "answer": "sin 30\u00b0 = 1/2",
+   "video": null
+  },
+  {
+   "n": 22,
+   "slug": "22-cos-difference-15",
+   "title": "Cosine Difference Formula",
+   "answer": "cos 15\u00b0 = (\u221a6+\u221a2)/4 \u2248 0.966",
+   "video": null
+  },
+  {
+   "n": 23,
+   "slug": "23-inverse-sine",
+   "title": "Inverse Sine",
+   "answer": "30\u00b0",
+   "video": null
+  },
+  {
+   "n": 24,
+   "slug": "24-solve-sin-equation",
+   "title": "Solve a Sine Equation",
+   "answer": "x = 30\u00b0 or 150\u00b0",
+   "video": null
+  },
+  {
+   "n": 25,
+   "slug": "25-solve-tan-equation",
+   "title": "Solve a Tangent Equation",
+   "answer": "x = 45\u00b0 or 225\u00b0",
+   "video": null
+  },
+  {
+   "n": 26,
+   "slug": "26-triangle-area-sas",
+   "title": "Triangle Area (SAS)",
+   "answer": "Area \u2248 37.9",
+   "video": null
+  },
+  {
+   "n": 27,
+   "slug": "27-vector-magnitude-direction",
+   "title": "Vector Magnitude & Direction",
+   "answer": "|v| = 10, \u03b8 \u2248 53.1\u00b0",
+   "video": null
+  },
+  {
+   "n": 28,
+   "slug": "28-parametric-eliminate",
+   "title": "Parametric to Rectangular",
+   "answer": "y = 2x + 1; at x=3, y=7",
+   "video": null
+  },
+  {
+   "n": 29,
+   "slug": "29-polar-convert",
+   "title": "Polar Coordinates",
+   "answer": "(3\u221a2, 45\u00b0) \u2248 (4.24, 45\u00b0)",
+   "video": null
+  },
+  {
+   "n": 30,
+   "slug": "30-complex-trig-form",
+   "title": "Complex Number Trig Form",
+   "answer": "z = \u221a3 + i \u2248 1.73 + i",
+   "video": null
+  }
+ ],
+ "statistics": [
+  {
+   "n": 31,
+   "slug": "31-u4f1-correlation-r",
+   "title": "Formula 1: Correlation r",
+   "answer": "r: strength + direction, -1 to 1",
+   "video": null
+  },
+  {
+   "n": 32,
+   "slug": "32-u4f2-regression-line",
+   "title": "Formula 2: Regression Line",
+   "answer": "yhat = a + bx",
+   "video": null
+  },
+  {
+   "n": 33,
+   "slug": "33-u4f3-residuals-r2",
+   "title": "Formula 3: Residuals and r-Squared",
+   "answer": "residual = y - yhat; r\u00b2 = % explained",
+   "video": null
+  },
+  {
+   "n": 34,
+   "slug": "34-u4p1-interpret-r",
+   "title": "Problem 1: Interpret r = -0.85",
+   "answer": "Strong negative linear relationship",
+   "video": null
+  },
+  {
+   "n": 35,
+   "slug": "35-u4p2-predict",
+   "title": "Problem 2: Predict With the Line",
+   "answer": "yhat = 22",
+   "video": null
+  },
+  {
+   "n": 36,
+   "slug": "36-u4p3-slope-meaning",
+   "title": "Problem 3: Slope Meaning",
+   "answer": "Slope 3 points/hour, start 5",
+   "video": null
+  },
+  {
+   "n": 37,
+   "slug": "37-u4p4-residual",
+   "title": "Problem 4: Compute a Residual",
+   "answer": "Residual = +4 (above line)",
+   "video": null
+  },
+  {
+   "n": 38,
+   "slug": "38-u4p5-r-squared",
+   "title": "Problem 5: r-Squared",
+   "answer": "r\u00b2 = 81% explained",
+   "video": null
+  },
+  {
+   "n": 39,
+   "slug": "39-u4p6-slope-from-r",
+   "title": "Problem 6: Slope From r",
+   "answer": "b = 2",
+   "video": null
+  },
+  {
+   "n": 40,
+   "slug": "40-u4p7-causation",
+   "title": "Problem 7: Correlation vs Causation",
+   "answer": "Association only, not causation",
+   "video": null
+  },
+  {
+   "n": 41,
+   "slug": "41-u5f1-conditional-prob",
+   "title": "Formula 1: Conditional Probability",
+   "answer": "P(A|B) = P(A and B)/P(B)",
+   "video": null
+  },
+  {
+   "n": 42,
+   "slug": "42-u5f2-independence",
+   "title": "Formula 2: Independence",
+   "answer": "P(A and B) = P(A)P(B)",
+   "video": null
+  },
+  {
+   "n": 43,
+   "slug": "43-u5f3-binomial",
+   "title": "Formula 3: Binomial Distribution",
+   "answer": "Binomial: check BINS first",
+   "video": null
+  },
+  {
+   "n": 44,
+   "slug": "44-u5p1-conditional",
+   "title": "Problem 1: Conditional Probability",
+   "answer": "P(A|B) = 0.40 = 40%",
+   "video": null
+  },
+  {
+   "n": 45,
+   "slug": "45-u5p2-independent-and",
+   "title": "Problem 2: Independent And",
+   "answer": "P(both) = 0.20 = 20%",
+   "video": null
+  },
+  {
+   "n": 46,
+   "slug": "46-u5p3-complement",
+   "title": "Problem 3: Complement Rule",
+   "answer": "P(no rain) = 0.65 = 65%",
+   "video": null
+  },
+  {
+   "n": 47,
+   "slug": "47-u5p4-expected-value",
+   "title": "Problem 4: Expected Value",
+   "answer": "E(X) = $2 per play",
+   "video": null
+  },
+  {
+   "n": 48,
+   "slug": "48-u5p5-binomial-prob",
+   "title": "Problem 5: Binomial Probability",
+   "answer": "P(2 heads) = 0.3125",
+   "video": null
+  },
+  {
+   "n": 49,
+   "slug": "49-u5p6-binomial-mean-sd",
+   "title": "Problem 6: Binomial Mean and SD",
+   "answer": "Mean 30, SD \u2248 4.58",
+   "video": null
+  },
+  {
+   "n": 50,
+   "slug": "50-u5p7-two-way-table",
+   "title": "Problem 7: Two-Way Table",
+   "answer": "P(pass|studied) = 62.5%",
+   "video": null
+  }
+ ]
+}
