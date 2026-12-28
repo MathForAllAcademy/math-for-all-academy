@@ -1,0 +1,18 @@
+name: Unpack study guides
+on:
+  push:
+    paths: ['study-guides-*.zip']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for z in study-guides-part1.zip study-guides-images1.zip study-guides-images2.zip; do [ -f "$z" ] && unzip -o "$z" && rm "$z"; done
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Add study guides with practice Examples" || exit 0
+          git push
